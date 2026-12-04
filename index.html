@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>슬기로운 가계부</title>
+<meta name="description" content="가족·커플과 함께 쓰는 공유 가계부. 내 돈은 나만 보고, 함께 쓴 돈은 같이 봐요.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #f5f4f0;
+    --card: #ffffff;
+    --ink: #1c1c1a;
+    --muted: #6b6b66;
+    --line: #e4e2dc;
+    --accent: #2b59c3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --card: #1e1e1c;
+      --ink: #ecebe6;
+      --muted: #a3a29c;
+      --line: #33322f;
+      --accent: #7c9cf0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; gap: 18px; align-items: center; }
+  header img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+  h1 { font-size: 28px; margin: 0; }
+  .sub { color: var(--muted); margin: 2px 0 0; }
+  .store {
+    display: inline-block; margin-top: 28px; padding: 12px 22px; border-radius: 999px;
+    background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600;
+  }
+  section {
+    margin-top: 32px; background: var(--card); border: 1px solid var(--line);
+    border-radius: 18px; padding: 8px 20px;
+  }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  li:last-child { border-bottom: 0; }
+  li b { display: block; }
+  li span { color: var(--muted); font-size: 15px; }
+  footer { margin-top: 32px; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="슬기로운 가계부 아이콘">
+    <div>
+      <h1>슬기로운 가계부</h1>
+      <p class="sub">가족과 함께 쓰는 공유 가계부</p>
+    </div>
+  </header>
+
+  <a class="store" href="https://apps.apple.com/kr/app/id6841077163">App Store에서 받기</a>
+
+  <section>
+    <ul>
+      <li><b>내 가계부와 공유 가계부</b><span>내 돈은 나만 보고, 함께 쓴 돈은 가족·커플·룸메이트와 같이 봐요.</span></li>
+      <li><b>빠른 기록</b><span>금액만 넣으면 끝. 영수증 사진, 위젯, Siri로도 기록해요.</span></li>
+      <li><b>한눈에 보는 통계</b><span>남은 예산, 오늘 쓸 수 있는 돈, 카테고리·카드별 사용액.</span></li>
+      <li><b>정산</b><span>누가 누구에게 얼마를 보내면 되는지 계산해 줘요.</span></li>
+      <li><b>내 iCloud에 저장</b><span>기록은 내 iCloud에만 저장되고 개발자 서버로 보내지 않아요.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><a href="https://yuniheo.github.io/Wise-Ledger-privacy/">개인정보 처리방침</a> · 문의 yuniheo@gmail.com</p>
+    <p>© 2026 Heo Gang Yoon</p>
+  </footer>
+</main>
+</body>
+</html>
